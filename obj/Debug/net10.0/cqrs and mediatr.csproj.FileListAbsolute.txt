@@ -1,0 +1,46 @@
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\appsettings.Development.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\appsettings.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.staticwebassets.endpoints.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.exe
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.deps.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.runtimeconfig.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\cqrs and mediatr.pdb
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\MediatR.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\MediatR.Contracts.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.csproj.AssemblyReference.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.AssemblyInfoInputs.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.AssemblyInfo.cs
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.csproj.CoreCompileInputs.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.MvcApplicationPartsAssemblyInfo.cs
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.MvcApplicationPartsAssemblyInfo.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\scopedcss\bundle\cqrs and mediatr.styles.css
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\staticwebassets.build.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\staticwebassets.development.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\swae.build.ex.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and.9BCC38DA.Up2Date
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\refint\cqrs and mediatr.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.pdb
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\cqrs and mediatr.genruntimeconfig.cache
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\obj\Debug\net10.0\ref\cqrs and mediatr.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\ASI - Applied Science International\Clean Architecture\cqrs\cqrs and mediatr\cqrs and mediatr\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll

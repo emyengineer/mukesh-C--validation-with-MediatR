@@ -1,0 +1,6 @@
+@cqrs_and_mediatr_HostAddress = http://localhost:5142
+
+GET {{cqrs_and_mediatr_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
